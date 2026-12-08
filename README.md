@@ -58,6 +58,7 @@ QQ群：1051039185
 
 # 📖 How to Use
 <img src="images/ALAide操作图1.png">
+<br>
 ---
 
 # 繁體中文
@@ -103,3 +104,4 @@ QQ群：1051039185
   
 # 📖 How to Use
 <img src="images/ALAide操作图2.png">
+<br>
