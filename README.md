@@ -3,7 +3,7 @@
 
 [简体中文](#简体中文) | [繁體中文](#繁體中文)
 
-[Discord 社群](https://discord.com)
+[Discord 社群](https://discord.gg/V7xsqsNZE)
 
 QQ群：1051039185
 
